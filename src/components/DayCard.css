@@ -1,0 +1,38 @@
+.day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.status-icon.completed {
+    color: var(--accent);
+}
+
+.day-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+.day-footer {
+    margin-top: auto;
+}
+
+.status-text {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+}
+
+.available .day-number {
+    color: var(--primary);
+}
+
+.completed .day-number {
+    color: var(--accent);
+}
